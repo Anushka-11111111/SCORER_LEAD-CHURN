@@ -1,0 +1,21 @@
+# Web API
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.10.0
+pydantic-settings>=2.6.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# HTTP client (CRM API)
+httpx>=0.27.0
+
+# Data & ML pipeline
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+xgboost>=2.0.0
+joblib>=1.3.0
+
+# Background jobs (main.py scheduler)
+apscheduler>=3.10.0
